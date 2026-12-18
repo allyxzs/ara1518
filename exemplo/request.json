@@ -1,0 +1,11 @@
+{
+  "full_name": "Maria Example",
+  "company": "Shop Example Ltda.",
+  "request_type": "access",
+  "data_categories": [
+    "purchase history",
+    "contact data"
+  ],
+  "jurisdiction": "BR",
+  "language": "en"
+}
